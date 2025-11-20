@@ -7,3 +7,6 @@ __pycache__/
 .env
 *.sqlite
 
+ventes_detail_*.xlsx
+exports/
+
